@@ -4,6 +4,27 @@
   <meta charset="UTF-8" />
   <title>Círculo de Estudios MIR²</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+.btn-maps {
+    background: #16864b;
+    display: inline-block;
+    margin: 5px;
+}
+
+.btn-maps:hover {
+    background: #106638;
+}
+
+@media (max-width: 600px) {
+    .mapa-contenedor iframe {
+        height: 300px;
+    }
+
+    .btn-maps {
+        display: block;
+        font-size: 14px;
+    }
+}
+
   <style>
 	#btnArriba{
   	position:fixed;
@@ -478,6 +499,48 @@ allowfullscreen></iframe>
   <div class="box">
     <h2>Contáctanos</h2>
     <p><strong>📍 Dirección:</strong> Calle Wari 280 - La Victoria</p>
+	<!-- UBICACIÓN DEL CÍRCULO DE ESTUDIOS MIR² -->
+
+<div class="ubicacion-mir2">
+
+    <h2>📍 Encuéntranos en Google Maps</h2>
+
+    <p>
+        ¡Visítanos! Estamos ubicados en Calle Wari 280,
+        La Victoria - Chiclayo.
+        Será un gusto recibirte en nuestro local.
+    </p>
+
+    <!-- MAPA INTERACTIVO -->
+    <div class="mapa-contenedor">
+        <iframe
+            src="https://maps.google.com/maps?q=Calle%20Wari%20280%2C%20La%20Victoria%2C%20Chiclayo%2C%20Peru&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <!-- BOTÓN PARA LLEGAR -->
+    <div style="text-align:center; margin-top:20px;">
+
+        <a
+          href="https://www.google.com/maps/dir/?api=1&destination=Calle%20Wari%20280%2C%20La%20Victoria%2C%20Chiclayo%2C%20Peru"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-maps">
+
+          📍 Cómo llegar a MIR² con Google Maps
+
+        </a>
+
+    </div>
+
+</div>
+	  
     <p><strong>📱 WhatsApp:</strong> 990220661</p>
     <p><strong>📧 Email:</strong> circulomir2@gmail.com</p>
     <p>
