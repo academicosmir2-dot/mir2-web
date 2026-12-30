@@ -60,6 +60,35 @@
         font-size: 14px;
     }
 	}
+ 
+  /* CONTADOR DE VISITAS MIR2 */
+.contador-mir2 {
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    color: white;
+    background: #0b3c6d;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.contador-mir2 h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.contador-mir2 .counterapi {
+    min-height: 44px;
+    font-size: 24px;
+}
+
+.contador-mir2 p {
+    color: #f2b705;
+    font-size: 14px;
+}
+  
+  
   </style>
 </head>
 <body>
@@ -719,16 +748,32 @@ async function buscarAlumno() {
 
 
 
-
-
-
-
-
-	
 <footer>
-  <p>© 2026 Círculo de Estudios MIR²</p>
+  <p>© 2027 Círculo de Estudios MIR²</p>
   <p>Modelo de Ímpetu, Responsabilidad y Respeto</p>
+
+  <!-- CONTADOR DE VISITAS -->
+  <div class="contador-mir2">
+
+    <h3>👁 VISITAS A NUESTRA PÁGINA</h3>
+
+    <div class="counterapi"
+         key="mir2-inicio"
+         label="visitas"
+         color="#ffffff"
+         bg="transparent"
+         iconColor="#f2b705"
+         style="min-height:44px;">
+    </div>
+
+    <p>¡Gracias por confiar en MIR²!</p>
+
+  </div>
 </footer>
+
+
+<!-- ACTIVAR CONTADOR COUNTERAPI -->
+<script src="https://counterapi.com/c.js" async></script>	
 
 
 </body>
